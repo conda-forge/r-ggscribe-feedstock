@@ -1,4 +1,4 @@
-{% set version = "1.0.0" %}
+{% set version = "2.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ggscribe_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggscribe/ggscribe_{{ version }}.tar.gz
-  sha256: 9ec3d09e106e45c163fd8350ad2f426c9ee56eac1074921ea2de7381df2f4c89
+  sha256: 13251124309991f010919db68515c1274f203458e5d9bcf1ebf54c0f40147c26
 
 build:
   number: 0
