@@ -3,7 +3,7 @@
 
 package:
   name: r-ggscribe
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 13251124309991f010919db68515c1274f203458e5d9bcf1ebf54c0f40147c26
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
